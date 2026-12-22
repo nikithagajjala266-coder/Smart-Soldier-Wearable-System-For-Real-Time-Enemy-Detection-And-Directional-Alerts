@@ -75,12 +75,32 @@ The project has scope for further development through:
 - Advanced Sensor Fusion: Combining multiple sensor inputs for richer situational information.
 - Improved Alert Interface: Further developing wearable notification mechanisms.
 - Prototype Refinement: Improving integration, usability and wearable design.
+  ### Prototype Images
+
+![Smart Soldier Prototype 1](Prototype1.jpeg)
+
+![Smart Soldier Prototype 4](Prototype4.jpeg)
+
+![Smart Soldier Prototype 3](Prototype3.jpeg)
+
+![Smart Soldier Prototype 5](Prototype5.jpeg)
+
+![Smart Soldier Prototype 2](Prototype2.jpeg)
 
 ## 09. Project Significance
 
 This project explores the practical intersection of embedded systems, radar technology, wireless communication and wearable electronics. Its broader objective is to demonstrate how compact intelligent sensing platforms can support personnel awareness and coordination in challenging environments.
+## 10. Future Scope
 
-## 10. Project Information
+The project can be further enhanced through the following developments:
+
+- **Thermal Sensing:** Integration of thermal sensing technology to improve detection capabilities in low-visibility environments.
+- **Improved Identification:** Enhancing teammate identification and recognition reliability.
+- **Alert Enhancement:** Further improving alert mechanisms for better user awareness.
+- **Wearable Optimization:** Refining the design for improved comfort, portability and practical usability.
+
+
+## 11. Project Information
 
 Project Name: Smart Soldier Wearable System
 
@@ -90,6 +110,10 @@ Team Members:
 
 - G. Nikitha
 - G. V. S. Babitha Kruthi
+  
+Department: Electronics And Communications Engineering
+
+College: G. Pulla Reddy Engineering College(Autonomous),Kurnool
 
 Domain: Embedded Systems | Wearable Technology | Intelligent Sensing
 
